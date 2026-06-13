@@ -1,0 +1,19 @@
+{
+  "candidateId": "9b43155c-cf5b-4edc-8ba2-a1bd614fcd56",
+  "projectId": "fba9468d-0a9e-45eb-a54e-2f89f1de409c",
+  "runId": "bea30eb9-6606-432f-aa3f-2eb616527484",
+  "conversationId": "022f6256-b679-42de-8e34-836492d1d2af",
+  "provenance": {
+    "summary": "Detected from .od-skills/agent-browser-72f225408d/SKILL.md after a successful run.",
+    "detectedAt": 1781361828300
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": ".od-skills/agent-browser-72f225408d/SKILL.md",
+      "label": ".od-skills/agent-browser-72f225408d/SKILL.md",
+      "size": 8929,
+      "copied": true
+    }
+  ]
+}
